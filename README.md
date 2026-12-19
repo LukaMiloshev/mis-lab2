@@ -15,13 +15,17 @@ Flutter апликација за рецепти што користи API од 
 
 ## Структура
 
+```
 lib/
   models/     # Category, Meal, MealDetail
   services/   # ApiService (HTTP повици)
   screens/    # categories, meals, meal detail
   widgets/    # CategoryCard, MealCard
+```
 
 ## Стартување
 
+```
 flutter pub get
 flutter run
+```
