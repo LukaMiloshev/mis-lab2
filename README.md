@@ -1,17 +1,27 @@
-# meals_app
+# Рецепти
 
-A new Flutter project.
+**Лука Милошев** | Индекс: **221116**
 
-## Getting Started
+Лабораториска вежба 2 по предметот *Мобилни информациски системи*.
 
-This project is a starting point for a Flutter application.
+Flutter апликација за рецепти што користи API од [TheMealDB](https://www.themealdb.com/api.php).
 
-A few resources to get you started if this is your first Flutter project:
+## Функционалности
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Листа на категории на јадења (име, слика, опис) со пребарување
+- Јадења по категорија во grid со пребарување
+- Детален рецепт: слика, состојки, инструкции и YouTube линк
+- Рандом рецепт преку копче во AppBar
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Структура
+
+lib/
+  models/     # Category, Meal, MealDetail
+  services/   # ApiService (HTTP повици)
+  screens/    # categories, meals, meal detail
+  widgets/    # CategoryCard, MealCard
+
+## Стартување
+
+flutter pub get
+flutter run
